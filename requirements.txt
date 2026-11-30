@@ -1,6 +1,6 @@
 git+https://github.com/avwx-rest/avwx-api-core@7bd865d09769e78ad6e184319dbc209b1bffbe4b
 
-avwx-engine[all]==1.9.10
+avwx-engine[all]==1.9.12
 hypercorn~=0.18
 # quart-openapi 1.7.2 calls Quart.make_default_options_response() with no arguments; Quart
 # 0.23.0 made it require a ctx, which turned every CORS-wrapped request into a 500.
